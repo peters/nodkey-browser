@@ -67,7 +67,7 @@ only for a new account.
 
    ```text
    Source: https://github.com/peters/nodkey-browser (commit <sha>).
-   Build: Node 24.21 (.nvmrc), Rust with wasm32-unknown-unknown and
+   Build: Node 24.24 (.nvmrc), Rust with wasm32-unknown-unknown and
    wasm-bindgen-cli (version in Cargo.lock). npm ci && npm run build.
    The package is dist/nodkey-firefox-<version>.zip.
    The protocol code (WebAssembly) comes from https://github.com/peters/nodkey-cli

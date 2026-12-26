@@ -42,7 +42,7 @@ Shared company rules apply: `fintermobilityas/company` (checkout `~/github/compa
 
 | Command | What it does |
 | --- | --- |
-| `npm ci` | Install (Node 24.21, see `.nvmrc`) |
+| `npm ci` | Install (Node 24.24, see `.nvmrc`) |
 | `npm run wasm` | Build the WebAssembly module into `src/wasm` (needs `wasm-bindgen-cli` with the version in `Cargo.lock`) |
 | `npm run validate` | Lint, format check, type checks, tests and build |
 | `npm run build` | `dist/chromium`, `dist/firefox` and a zip of each; `dist/safari` for the Mac app |

@@ -38,7 +38,7 @@ the preview. Firefox's separate manual browser test is outside this proof.
 
 | Tool | Version source | Image provision |
 | --- | --- | --- |
-| Node 24.21.0 and bundled npm | `.nvmrc` | `/opt/node`; checked by `pins.json` |
+| Node 24.24.0 and bundled npm | `.nvmrc` | `/opt/node`; checked by `pins.json` |
 | Rust 1.99.0, rustup 1.29.1 | Existing worker pins; CI inherits Rust from the runner | `/opt/rust`, `/opt/rustup`; includes `wasm32-unknown-unknown` |
 | wasm-bindgen 0.2.129 | `Cargo.lock` | `/opt/wasm-bindgen`; checked by `pins.json` |
 | localci 0.1.0 | Latest public release checked during setup | `/usr/local/bin`; archive checked against `SHA256SUMS` |
