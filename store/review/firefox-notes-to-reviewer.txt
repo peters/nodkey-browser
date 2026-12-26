@@ -15,7 +15,7 @@ New in {version}: Make a strong password. Save offers only for new logins and ca
 Permissions: no change. Data collection: no change (the new request is authentication information, website activity and website content, which are declared already).
 
 Source: https://github.com/peters/nodkey-browser (commit {commit}). The source package is attached.
-Build: Node 24.21 (.nvmrc), Rust with wasm32-unknown-unknown and wasm-bindgen-cli (version in Cargo.lock). npm ci && npm run build. The package is dist/nodkey-firefox-{version}.zip.
+Build: Node 24.24 (.nvmrc), Rust with wasm32-unknown-unknown and wasm-bindgen-cli (version in Cargo.lock). npm ci && npm run build. The package is dist/nodkey-firefox-{version}.zip.
 The protocol code (WebAssembly) comes from https://github.com/peters/nodkey-cli at the revision in Cargo.toml ({proto}).
 
 The innerHTML warnings: content.js sets a constant SVG icon string that is built into the package; the other uses are in the Vue runtime. No page or remote content goes into innerHTML.

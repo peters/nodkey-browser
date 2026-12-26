@@ -127,7 +127,7 @@ then, build it from source (below) and load it unpacked.
 
 ## Build
 
-You need Node 24.21 (`.nvmrc`), Rust with the `wasm32-unknown-unknown` target and
+You need Node 24.24 (`.nvmrc`), Rust with the `wasm32-unknown-unknown` target and
 `wasm-bindgen-cli` (the version in `Cargo.lock`).
 
 ```sh
